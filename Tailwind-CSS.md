@@ -3,6 +3,7 @@ For styling `Tailwind CSS` is used.
 Theme extension for colors, font, plugins and more can be found in `tailwind.config.js`.
 In this project `Tailwind form` plugin is added.
 
+## tailwind.config.js
 ```
 /** @type {import('tailwindcss').Config} */
 module.exports = {
