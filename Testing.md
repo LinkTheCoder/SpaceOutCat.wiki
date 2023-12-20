@@ -13,7 +13,13 @@ npm run test:watch
 ```
 
 ## E2E
-For tutorial how to use Cypress visit their docs: [Cypress Documentation](https://docs.cypress.io/guides/overview/why-cypress)
+For tutorial how to use Playwright visit their docs: [Playwright Documentation](https://playwright.dev/docs/intro)
 ```console
-npx cypress open
+npx playwright test
+```
+```console
+npx playwright show-report
+```
+```console
+npx playwright test --ui
 ```
