@@ -9,4 +9,5 @@ Runs the e2e test
 
 ### Actions secrets and variables
 Is available in the repository inside the section ```secrets and variables``` then ```Actions```.
-One options to be able to use variables trough Github Actions.
+
+This is one option to be able to use variables trough Github Actions.
