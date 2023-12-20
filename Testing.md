@@ -1,4 +1,4 @@
-This project has installed `React Testing Library`, `Jest` & `Cypress`
+This project has installed `React Testing Library`, `Jest` & `Playwright`
 
 ## Unit & Integration Test
 
